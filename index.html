@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Home Food</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#order">Order</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="cart-toggle" class="cart-btn">Cart (<span id="cart-count">0</span>)</button></li>
+            </ul>
+        </div>
+    </nav>
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>Welcome to Our Landing Page</h1>
+            <p>Modern, responsive, and interactive web experiences.</p>
+            <a href="#services" class="cta-btn">Learn More</a>
+        </div>
+    </section>
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam vitae.</p>
+    </section>
+    <section id="services" class="section">
+        <h2>Our Services</h2>
+        <p>We offer a range of web development and design services.</p>
+    </section>
+    <section id="order" class="section products">
+        <h2>Order</h2>
+        <p>Choose from our delicious Home Food selection and place your order.</p>
+        <div class="product-grid">
+            <article class="product-card" data-id="pizza">
+                <img src="https://images.unsplash.com/photo-1606756791745-7d2e2b8fa8b8?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=abc" alt="Pizza" class="product-image">
+                <h3>Margherita Pizza</h3>
+                <p class="price">9.99</p>
+                <button class="order-btn" data-product="Margherita Pizza" data-price="9.99">Add to cart</button>
+            </article>
+            <article class="product-card" data-id="burger">
+                <img src="https://images.unsplash.com/photo-1550317138-10000687a72b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=def" alt="Burger" class="product-image">
+                <h3>Classic Burger</h3>
+                <p class="price">7.49</p>
+                <button class="order-btn" data-product="Classic Burger" data-price="7.49">Add to cart</button>
+            </article>
+            <article class="product-card" data-id="salad">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=ghi" alt="Salad" class="product-image">
+                <h3>Fresh Salad</h3>
+                <p class="price">6.25</p>
+                <button class="order-btn" data-product="Fresh Salad" data-price="6.25">Add to cart</button>
+            </article>
+        </div>
+    </section>
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <p>Get in touch for more information.</p>
+    </section>
+    <script src="script.js"></script>
+    <!-- Cart sidebar -->
+    <aside id="cart-sidebar" class="cart-sidebar" aria-hidden="true">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="cart-close" aria-label="Close cart">×</button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="empty">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">Total: $<span id="cart-total">0.00</span></div>
+            <button id="checkout-btn" class="checkout-btn">Checkout</button>
+        </div>
+    </aside>
+</body>
+</html>
